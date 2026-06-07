@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تغطية شاملة لكأس العالم 2026 - مباريات ودية - أخبار المنتخبات - تحليلات">
+    <title>⚽ كأس العالم 2026 - تغطية شاملة</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* هيدر */
+        .header {
+            background: linear-gradient(135deg, #0a0a2e, #1a1a4e);
+            color: white;
+            padding: 25px 15px;
+            text-align: center;
+            border-bottom: 3px solid #ffd700;
+        }
+        .header h1 { font-size: 24px; }
+        .header p { font-size: 13px; color: #ffd700; margin-top: 5px; }
+        
+        /* ناف بار */
+        .nav {
+            background: white;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav a {
+            text-decoration: none;
+            color: #1a1a4e;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            transition: 0.3s;
+            background: #f0f2f5;
+        }
+        .nav a:hover, .nav a.active {
+            background: #1a1a4e;
+            color: #ffd700;
+        }
+        
+        /* المحتوى */
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        
+        /* كارت */
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 15px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .card h3 { color: #1a1a4e; margin-bottom: 10px; }
+        .card h3 .icon { margin-left: 5px; }
+        
+        /* مباراة */
+        .match-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            text-align: center;
+            padding: 15px 0;
+        }
+        .team .flag { font-size: 45px; }
+        .team .name { font-size: 13px; font-weight: bold; margin-top: 5px; }
+        .vs { font-size: 18px; color: #888; }
+        .match-date { text-align: center; font-size: 12px; color: #888; margin-top: 5px; }
+        
+        /* جدول */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+        th {
+            background: #1a1a4e;
+            color: white;
+            padding: 10px;
+        }
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+        tr:hover td { background: #f5f5ff; }
+        
+        /* أزرار */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+            transition: 0.3s;
+            text-align: center;
+        }
+        .btn-primary {
+            background: #1a1a4e;
+            color: white;
+        }
+        .btn-gold {
+            background: #ffd700;
+            color: #1a1a4e;
+        }
+        
+        /* إعلان */
+        .ad-box {
+            background: #fff9e6;
+            border: 2px dashed #ffd700;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+            font-size: 13px;
+            color: #8b6914;
+        }
+        
+        /* أخبار */
+        .news-grid {
+            display: grid;
+            gap: 15px;
+        }
+        .news-item {
+            padding: 15px;
+            background: #fafafa;
+            border-radius: 10px;
+            border-right: 3px solid #1a1a4e;
+        }
+        .news-item h4 { color: #1a1a4e; font-size: 14px; }
+        .news-item p { font-size: 12px; color: #666; margin-top: 5px; }
+        .news-item a { color: #ffd700; font-size: 12px; text-decoration: none; }
+        
+        /* فوتر */
+        footer {
+            background: #1a1a4e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+            font-size: 12px;
+        }
+        footer a { color: #ffd700; text-decoration: none; margin: 0 5px; }
+    </style>
+</head>
+<body>
+
+<!-- هيدر -->
+<header class="header">
+    <h1>🏆 كأس العالم 2026</h1>
+    <p>تغطية شاملة | أخبار | مباريات ودية | تحليلات</p>
+</header>
+
+<!-- ناف بار -->
+<nav class="nav">
+    <a href="index.html" class="active">🏠 الرئيسية</a>
+    <a href="friendly.html">⚽ المباريات الودية</a>
+    <a href="teams.html">🌍 المنتخبات</a>
+    <a href="news.html">📰 الأخبار</a>
+    <a href="videos.html">📹 فيديوهات</a>
+    <a href="about.html">ℹ️ عن الموقع</a>
+</nav>
+
+<!-- محتوى -->
+<div class="container">
+
+    <!-- آخر مباراة ودية -->
+    <div class="card">
+        <h3>🔴 آخر مباراة ودية</h3>
+        <div class="match-box">
+            <div class="team">
+                <div class="flag">🇪🇬</div>
+                <div class="name">مصر</div>
+            </div>
+            <div class="vs"><b>2 - 1</b></div>
+            <div class="team">
+                <div class="flag">🇧🇷</div>
+                <div class="name">البرازيل</div>
+            </div>
+        </div>
+        <div class="match-date">📅 4 يونيو 2026 | 🏟️ ستاد القاهرة</div>
+        <div style="text-align:center; margin-top:10px;">
+            <a href="match1.html" class="btn btn-primary">📊 تقرير المباراة</a>
+        </div>
+    </div>
+
+    <!-- المباريات الودية القادمة -->
+    <div class="card">
+        <h3>📅 المباريات الودية القادمة</h3>
+        
+        <div class="match-box">
+            <div class="team">
+                <div class="flag">🇦🇷</div>
+                <div class="name">الأرجنتين</div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="team">
+                <div class="flag">🇩🇪</div>
+                <div class="name">ألمانيا</div>
+            </div>
+        </div>
+        <div class="match-date">📅 8 يونيو | ⏰ 9:00 مساءً | 🏟️ ملعب لوسيل</div>
+        <div style="text-align:center; margin-top:10px;">
+            <a href="friendly.html" class="btn btn-gold">📋 كل المباريات الودية</a>
+        </div>
+    </div>
+
+    <!-- إعلان -->
+    <div class="ad-box">
+        📢 مساحة إعلانية متاحة<br>
+        <small>للإعلان: ads@worldcup2026.com</small>
+    </div>
+
+    <!-- المنتخبات -->
+    <div class="card">
+        <h3>🌍 المنتخبات المشاركة</h3>
+        <table>
+            <tr><th>المجموعة</th><th>المنتخبات</th></tr>
+            <tr><td>A</td><td>🇪🇬 مصر - 🇧🇷 البرازيل - 🇯🇵 اليابان - 🇨🇦 كندا</td></tr>
+            <tr><td>B</td><td>🇦🇷 الأرجنتين - 🇩🇪 ألمانيا - 🇰🇷 كوريا - 🇲🇦 المغرب</td></tr>
+            <tr><td>C</td><td>🇫🇷 فرنسا - 🇪🇸 إسبانيا - 🇲🇽 المكسيك - 🇸🇦 السعودية</td></tr>
+            <tr><td>D</td><td>🏴󠁧󠁢󠁥󠁮󠁧󠁿 إنجلترا - 🇵🇹 البرتغال - 🇺🇾 أوروجواي - 🇶🇦 قطر</td></tr>
+        </table>
+        <div style="text-align:center; margin-top:10px;">
+            <a href="teams.html" class="btn btn-primary">🌍 كل المنتخبات</a>
+        </div>
+    </div>
+
+    <!-- آخر الأخبار -->
+    <div class="card">
+        <h3>📰 آخر أخبار كأس العالم</h3>
+        <div class="news-grid">
+            <div class="news-item">
+                <h4>⚽ محمد صلاح يقود مصر في المونديال</h4>
+                <p>النجم المصري جاهز لقيادة الفراعنة في كأس العالم 2026</p>
+                <a href="news.html">اقرأ المزيد ←</a>
+            </div>
+            <div class="news-item">
+                <h4>🏟️ الملاعب جاهزة لاستضافة المونديال</h4>
+                <p>16 ملعباً في 3 دول تستعد لاستقبال أكبر حدث كروي</p>
+                <a href="news.html">اقرأ المزيد ←</a>
+            </div>
+            <div class="news-item">
+                <h4>📋 التشكيل المتوقع لجميع المنتخبات</h4>
+                <p>تعرف على تشكيلات المنتخبات المشاركة في البطولة</p>
+                <a href="news.html">اقرأ المزيد ←</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- إعلان -->
+    <div class="ad-box">
+        🛍️ تيشيرتات المنتخبات - اطلب الآن<br>
+        <small>خصم 20% لفترة محدودة</small>
+    </div>
+
+</div>
+
+<!-- فوتر -->
+<footer>
+    <p>© 2026 كأس العالم - جميع الحقوق محفوظة</p>
+    <p>
+        <a href="about.html">عن الموقع</a> |
+        <a href="contact.html">اتصل بنا</a> |
+        <a href="privacy.html">الخصوصية</a>
+    </p>
+</footer>
+
+</body>
+</html>
